@@ -1,44 +1,139 @@
 Folder PATH listing for volume Data Drive
-Volume serial number is 0000000B D6F0:0CFD
+Volume serial number is D6F0-0CFD
 D:.
+¦   dev.code-workspace
+¦   file_list.bat
+¦   LICENSE
+¦   README.md
+¦   tree.txt
+¦   
 +---.github
 ¦   +---workflows
+¦           release.yml
+¦           
++---cdn
+¦       .empty
+¦       Among Us in Minecraft v3_RP.zip
+¦       PhoenixSC - Among Us v3.zip
+¦       
 +---datapack
+¦   ¦   pack.mcmeta
+¦   ¦   pack.png
+¦   ¦   
 ¦   +---data
 ¦       +---discswapper
 ¦       ¦   +---dialog
+¦       ¦   ¦       menu.json
+¦       ¦   ¦       
 ¦       ¦   +---function
-¦       ¦   +---tags
-¦       ¦       +---item
+¦       ¦           load.mcfunction
+¦       ¦           menu.mcfunction
+¦       ¦           menu_alt.mcfunction
+¦       ¦           tick.mcfunction
+¦       ¦           
 ¦       +---mannequins
+¦       ¦   ¦   main.py
+¦       ¦   ¦   users.txt
+¦       ¦   ¦   
+¦       ¦   +---dialog
+¦       ¦   ¦       menu.json
+¦       ¦   ¦       
 ¦       ¦   +---function
+¦       ¦           egg.mcfunction
+¦       ¦           eggs.mcfunction
+¦       ¦           head.mcfunction
+¦       ¦           heads.mcfunction
+¦       ¦           load.mcfunction
+¦       ¦           mannequin.mcfunction
+¦       ¦           menu.mcfunction
+¦       ¦           tick.mcfunction
+¦       ¦           
 ¦       +---minecraft
 ¦       ¦   +---recipe
+¦       ¦   ¦       brown_dye_from_blue_yellow_red.json
+¦       ¦   ¦       green_dye_from_blue_yellow.json
+¦       ¦   ¦       hopper.json
+¦       ¦   ¦       invisible_glow_item_frame.json
+¦       ¦   ¦       invisible_item_frame.json
+¦       ¦   ¦       
 ¦       ¦   +---tags
 ¦       ¦       +---function
+¦       ¦               load.json
+¦       ¦               tick.json
+¦       ¦               
+¦       +---ttu
+¦       ¦   +---function
 ¦       +---ttuserver
 ¦       ¦   +---function
+¦       ¦           load.mcfunction
+¦       ¦           tick.mcfunction
+¦       ¦           
 ¦       +---worldutils
 ¦           +---dialog
+¦           ¦       config.json
+¦           ¦       
 ¦           +---function
+¦                   config.mcfunction
+¦                   info.mcfunction
+¦                   load.mcfunction
+¦                   set_config.mcfunction
+¦                   set_radius.mcfunction
+¦                   set_shape.mcfunction
+¦                   set_spawn.mcfunction
+¦                   spawn_range.mcfunction
+¦                   tick.mcfunction
+¦                   
 +---images
+¦   ¦   discmenu.png
+¦   ¦   worldutils_menu.png
+¦   ¦   
 ¦   +---icon
+¦           logo_test1.aseprite
+¦           logo_test1.gif
+¦           logo_test1.png
+¦           logo_test2.aseprite
+¦           logo_test2.png
+¦           new_ttu_server_logo.gif
+¦           new_ttu_server_logo.png
+¦           
 +---resourcepack
+    ¦   pack.mcmeta
+    ¦   pack.png
+    ¦   
     +---assets
         +---mannequins
         ¦   +---items
+        ¦   ¦       npc_spawn_egg.json
+        ¦   ¦       
         ¦   +---models
         ¦   ¦   +---item
+        ¦   ¦           npc_spawn_egg.json
+        ¦   ¦           
         ¦   +---textures
         ¦       +---item
+        ¦               npc_spawn_egg.png
+        ¦               
         +---minecraft
+        ¦   ¦   sounds.json
+        ¦   ¦   
         ¦   +---lang
+        ¦   ¦       default_en_us.json
+        ¦   ¦       en_us.json
+        ¦   ¦       
         ¦   +---sounds
         ¦   ¦   +---music
         ¦   +---textures
         ¦       +---entity
         ¦       ¦   +---decorated_pot
+        ¦       ¦           blank_pattern.png
+        ¦       ¦           flow_pottery_pattern.png
+        ¦       ¦           guster_pottery_pattern.png
+        ¦       ¦           
         ¦       +---item
+        ¦               blank_sherd.png
+        ¦               flow_pottery_sherd.png
+        ¦               guster_pottery_sherd.png
+        ¦               
         +---models
         ¦   +---items
         ¦   +---models
@@ -46,4 +141,9 @@ D:.
         ¦   +---textures
         ¦       +---item
         +---true_ending
+            ¦   sounds.json
+            ¦   
             +---sounds
+                    dragon.ogg
+                    free_the_end.ogg
+                    
