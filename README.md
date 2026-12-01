@@ -60,6 +60,10 @@ This doesn't add spawn protection, but it notifies players when they leave the s
 - Double T, replacing guster (credit: TyBoMC)
 - Raider Red, replacing flow (credit: BenGamer427)
 
+### Christmas Chests
+
+- [Modrinth Link](https://modrinth.com/resourcepack/christmas-chests-all-year)
+
 #### Spawn Eggs
 
 - Add new spawn egg `mannequins:npc_spawn_egg` for spawning mannequins. Its texture is the NPC Spawn Egg texture from bedrock edition.
