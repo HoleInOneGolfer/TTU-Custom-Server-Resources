@@ -18,7 +18,7 @@
         {
             "type": "minecraft:plain_message",
             "contents": {
-                "text": "To manually set size run: /data modify storage worldutils:config radius set value <number>"
+                "text": "To manually set size run: /data modify storage ttu:worldutils radius set value <number>"
             }
         },
         {
@@ -59,7 +59,7 @@
             "label": "Confirm",
             "action": {
                 "type": "minecraft:dynamic/run_command",
-                "template": "/function worldutils:set_config {shape: $(shape), radius: $(radius)}"
+                "template": "/function ttu:worldutils/set_config {shape: $(shape), radius: $(radius)}"
             }
         }
     ]

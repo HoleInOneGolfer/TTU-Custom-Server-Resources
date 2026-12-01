@@ -1,6 +1,6 @@
 # TTU Custom Server Resources
 
-> Current Minecraft Version: 26.2
+> Current Minecraft Version: 26.3
 
 These are the custom resources for the TTU server. It includes various features and enhancements to improve gameplay and provide a unique experience for players as well as the textures to help support it.
 
@@ -14,37 +14,37 @@ The pack is made up of several modules, each providing different functionalities
 
 This module is specifically designed to pair with the audioplayer mod by letting the player use any disc model the want for their custom music discs.
 
-| Command                                                       | Description                                                    |
-| ------------------------------------------------------------- | -------------------------------------------------------------- |
-| `/function discswapper:menu` or `/trigger discmenu`           | Shows a custom dialog menu for swapping music discs.           |
-| `/function discswapper:menu_alt` or `/trigger discmenu set 2` | Shows an alternative text-based menu for swapping music discs. |
-| `/trigger discmodel set <number>`                             | Changes the model of the music disc to the specified number.   |
+| Command                                                           | Description                                                    |
+| ----------------------------------------------------------------- | -------------------------------------------------------------- |
+| `/function ttu:discswapper/menu` or `/trigger discmenu`           | Shows a custom dialog menu for swapping music discs.           |
+| `/function ttu:discswapper/menu_alt` or `/trigger discmenu set 2` | Shows an alternative text-based menu for swapping music discs. |
+| `/trigger discmodel set <number>`                                 | Changes the model of the music disc to the specified number.   |
 
 #### Mannequin
 
-| Command                                       | Description                                                                         | Example                                      |
-| --------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------- |
-| `/function mannequin:egg {name:<name>}`       | Gives the player the spawn egg for any player with specific name.                   | `/function mannequins:egg {name:jeb_}`       |
-| `/function mannequin:head {name:<name>}`      | Gives the player the heads for any player with specific name.                       | `/function mannequins:head {name:jeb_}`      |
-| `/function mannequin:mannequin {name:<name>}` | Spawns the mannequin for the player with specific name.                             | `/function mannequins:mannequin {name:jeb_}` |
-| `/function mannequin:eggs`                    | Gives the player all the spawn eggs for all the users implemented.                  |
-| `/function mannequin:heads`                   | Gives the player all the heads for all the users implemented.                       |
-| `/function mannequin:menu`                    | Shows a custom dialog menu for spawning mannequins and giving heads and spawn eggs. | `/function mannequins:menu`                  |
+| Command                                            | Description                                                                         | Example                                          |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------ |
+| `/function ttu:mannequins/egg {name:<name>}`       | Gives the player the spawn egg for any player with specific name.                   | `/function ttu:mannequins/egg {name:jeb_}`       |
+| `/function ttu:mannequins/head {name:<name>}`      | Gives the player the heads for any player with specific name.                       | `/function ttu:mannequins/head {name:jeb_}`      |
+| `/function ttu:mannequins/mannequin {name:<name>}` | Spawns the mannequin for the player with specific name.                             | `/function ttu:mannequins/mannequin {name:jeb_}` |
+| `/function ttu:mannequins/eggs`                    | Gives the player all the spawn eggs for all the users implemented.                  |
+| `/function ttu:mannequins/heads`                   | Gives the player all the heads for all the users implemented.                       |
+| `/function ttu:mannequins/menu`                    | Shows a custom dialog menu for spawning mannequins and giving heads and spawn eggs. | `/function ttu:mannequins/menu`                  |
 
 #### WorldUtils
 
 This doesn't add spawn protection, but it notifies players when they leave the spawn area in case your server has rules about griefing or PvP in the spawn area. It also allows you to have a tp to spawn and a suicide command for players to use.
 
-| Command                                                                    | Description                                                           | Example                                                     |
-| -------------------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------- |
-| `/function worldutils:config`                                              | Shows a custom dialog menu for configuring the spawn radius settings. |
-| `/function worldutils:set_spawn`                                           | Sets the spawn to the current location of the player.                 |
-| `/function worldutils:set_radius {radius:<number>}`                        | Sets the spawn radius to the specified number.                        | `/function worldutils:set_radius {radius:10}`               |
-| `/function worldutils:set_shape {shape:<sphere,square>}`                   | Sets the shape of the spawn radius to either circle or square.        | `/function worldutils:set_shape {shape:square}`             |
-| `/function worldutils:set_config {shape:<sphere,square>, radius:<number>}` | Sets both the shape and radius of the spawn radius at once.           | `/function worldutils:set_config {shape:square, radius:10}` |
-| `/function worldutils:info`                                                | Shows info about the current spawn radius and shape in chat.          |
-| `/trigger spawn_tp`                                                        | Teleports the player to the spawn point.                              |
-| `/trigger suicide`                                                         | Kills the player.                                                     |
+| Command                                                                        | Description                                                           | Example                                                         |
+| ------------------------------------------------------------------------------ | --------------------------------------------------------------------- | --------------------------------------------------------------- |
+| `/function ttu:worldutils/config`                                              | Shows a custom dialog menu for configuring the spawn radius settings. |
+| `/function ttu:worldutils/set_spawn`                                           | Sets the spawn to the current location of the player.                 |
+| `/function ttu:worldutils/set_radius {radius:<number>}`                        | Sets the spawn radius to the specified number.                        | `/function ttu:worldutils/set_radius {radius:10}`               |
+| `/function ttu:worldutils/set_shape {shape:<sphere,square>}`                   | Sets the shape of the spawn radius to either circle or square.        | `/function ttu:worldutils/set_shape {shape:square}`             |
+| `/function ttu:worldutils/set_config {shape:<sphere,square>, radius:<number>}` | Sets both the shape and radius of the spawn radius at once.           | `/function ttu:worldutils/set_config {shape:square, radius:10}` |
+| `/function ttu:worldutils/info`                                                | Shows info about the current spawn radius and shape in chat.          |
+| `/trigger spawn`                                                               | Teleports the player to the spawn point.                              |
+| `/trigger suicide`                                                             | Kills the player.                                                     |
 
 #### Recipe Changes
 

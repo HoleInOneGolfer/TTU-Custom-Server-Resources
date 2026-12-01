@@ -1,8 +1,5 @@
 {
     "values": [
-        "ttuserver:load",
-        "mannequins:load",
-        "discswapper:load",
-        "worldutils:load"
+        "ttu:load"
     ]
 }

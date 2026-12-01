@@ -1,8 +1,5 @@
 {
     "values": [
-        "ttuserver:tick",
-        "mannequins:tick",
-        "discswapper:tick",
-        "worldutils:tick"
+        "ttu:tick"
     ]
 }

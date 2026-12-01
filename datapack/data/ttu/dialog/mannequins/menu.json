@@ -21,21 +21,21 @@
             "label": "Spawn Egg",
             "action": {
                 "type": "minecraft:dynamic/run_command",
-                "template": "/function mannequins:egg {name:$(username)}"
+                "template": "/function ttu:mannequins/egg {name:$(username)}"
             }
         },
         {
             "label": "Head",
             "action": {
                 "type": "minecraft:dynamic/run_command",
-                "template": "/function mannequins:head {name:$(username)}"
+                "template": "/function ttu:mannequins/head {name:$(username)}"
             }
         },
         {
             "label": "Summon",
             "action": {
                 "type": "minecraft:dynamic/run_command",
-                "template": "/function mannequins:mannequin {name:$(username)}"
+                "template": "/function ttu:mannequins/mannequin {name:$(username)}"
             }
         }
     ]
